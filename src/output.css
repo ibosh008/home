@@ -7,8 +7,6 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-cyan-500: oklch(71.5% 0.143 215.221);
-    --color-blue-500: oklch(62.3% 0.214 259.815);
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -173,44 +171,17 @@
   .mt-\[90px\] {
     margin-top: 90px;
   }
-  .mt-\[400px\] {
-    margin-top: 400px;
-  }
   .flex {
     display: flex;
   }
   .table {
     display: table;
   }
-  .h-14 {
-    height: calc(var(--spacing) * 14);
-  }
-  .h-\[6px\] {
-    height: 6px;
-  }
-  .h-\[9px\] {
-    height: 9px;
-  }
-  .h-\[30px\] {
-    height: 30px;
-  }
-  .h-\[69px\] {
-    height: 69px;
-  }
   .h-\[96px\] {
     height: 96px;
   }
-  .h-\[700px\] {
-    height: 700px;
-  }
-  .h-\[px\] {
-    height: px;
-  }
-  .w-\[230px\] {
-    width: 230px;
-  }
-  .w-\[408px\] {
-    width: 408px;
+  .h-\[270px\] {
+    height: 270px;
   }
   .w-\[480px\] {
     width: 480px;
@@ -218,8 +189,17 @@
   .max-w-300 {
     max-width: calc(var(--spacing) * 300);
   }
+  .max-w-\[160px\] {
+    max-width: 160px;
+  }
+  .max-w-\[360px\] {
+    max-width: 360px;
+  }
   .max-w-\[560px\] {
     max-width: 560px;
+  }
+  .max-w-\[760px\] {
+    max-width: 760px;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -236,9 +216,6 @@
   .items-center {
     align-items: center;
   }
-  .justify-between {
-    justify-content: space-between;
-  }
   .rounded-\[66px\] {
     border-radius: 66px;
   }
@@ -246,18 +223,8 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
-  .bg-\[\#FF9A01\] {
-    background-color: #FF9A01;
-  }
   .bg-black {
     background-color: var(--color-black);
-  }
-  .bg-linear-to-r {
-    --tw-gradient-position: to right;
-    @supports (background-image: linear-gradient(in lab, red, red)) {
-      --tw-gradient-position: to right in oklab;
-    }
-    background-image: linear-gradient(var(--tw-gradient-stops));
   }
   .bg-\[linear-gradient\(86\.67deg\,_\#FF4B32_4\.74\%\,_\#FF9A01_58\.57\%\)\] {
     background-image: linear-gradient(86.67deg, #FF4B32 4.74%, #FF9A01 58.57%);
@@ -265,41 +232,11 @@
   .bg-\[url\(\.\/Rectangle\.png\)\] {
     background-image: url(./Rectangle.png);
   }
-  .from-cyan-500 {
-    --tw-gradient-from: var(--color-cyan-500);
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
-  }
-  .to-\[\#FF9A01\] {
-    --tw-gradient-to: #FF9A01;
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
-  }
-  .to-blue-500 {
-    --tw-gradient-to: var(--color-blue-500);
-    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
-  }
   .p-4 {
     padding: calc(var(--spacing) * 4);
   }
-  .p-\[36\,104\] {
-    padding: 36,104;
-  }
-  .p-\[36\,\] {
-    padding: 36,;
-  }
-  .p-\[36\] {
-    padding: 36;
-  }
-  .p-\[36px\,104\] {
-    padding: 36px,104;
-  }
-  .p-\[36px\,104px\] {
-    padding: 36px,104px;
-  }
   .pt-\[36px\] {
     padding-top: 36px;
-  }
-  .pt-\[366px\] {
-    padding-top: 366px;
   }
   .pr-\[104px\] {
     padding-right: 104px;
@@ -307,17 +244,17 @@
   .pb-\[36px\] {
     padding-bottom: 36px;
   }
-  .pb-\[366px\] {
-    padding-bottom: 366px;
-  }
-  .pl-\[104\] {
-    padding-left: 104;
-  }
   .pl-\[104px\] {
     padding-left: 104px;
   }
   .text-\[28px\] {
     font-size: 28px;
+  }
+  .text-\[40px\] {
+    font-size: 40px;
+  }
+  .text-\[48px\] {
+    font-size: 48px;
   }
   .text-\[64px\] {
     font-size: 64px;
@@ -329,12 +266,6 @@
   .font-bold {
     --tw-font-weight: var(--font-weight-bold);
     font-weight: var(--font-weight-bold);
-  }
-  .text-\[2\] {
-    color: 2;
-  }
-  .text-\[26\] {
-    color: 26;
   }
   .text-white {
     color: var(--color-white);
@@ -365,48 +296,6 @@
   syntax: "*";
   inherits: false;
   initial-value: solid;
-}
-@property --tw-gradient-position {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-gradient-from {
-  syntax: "<color>";
-  inherits: false;
-  initial-value: #0000;
-}
-@property --tw-gradient-via {
-  syntax: "<color>";
-  inherits: false;
-  initial-value: #0000;
-}
-@property --tw-gradient-to {
-  syntax: "<color>";
-  inherits: false;
-  initial-value: #0000;
-}
-@property --tw-gradient-stops {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-gradient-via-stops {
-  syntax: "*";
-  inherits: false;
-}
-@property --tw-gradient-from-position {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 0%;
-}
-@property --tw-gradient-via-position {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 50%;
-}
-@property --tw-gradient-to-position {
-  syntax: "<length-percentage>";
-  inherits: false;
-  initial-value: 100%;
 }
 @property --tw-font-weight {
   syntax: "*";
@@ -486,15 +375,6 @@
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
       --tw-border-style: solid;
-      --tw-gradient-position: initial;
-      --tw-gradient-from: #0000;
-      --tw-gradient-via: #0000;
-      --tw-gradient-to: #0000;
-      --tw-gradient-stops: initial;
-      --tw-gradient-via-stops: initial;
-      --tw-gradient-from-position: 0%;
-      --tw-gradient-via-position: 50%;
-      --tw-gradient-to-position: 100%;
       --tw-font-weight: initial;
       --tw-shadow: 0 0 #0000;
       --tw-shadow-color: initial;
